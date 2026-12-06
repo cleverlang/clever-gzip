@@ -1,5 +1,9 @@
 package gzip
 
+public import self.errors.*
+public import self.checksum.*
+public import self.deflate.*
+
 // gzip (RFC 1952): one member, a DEFLATE stream (inflate.clvr, from clever-png) between a
 // header and a trailer of CRC-32 and size. One shot: the whole member in, the whole output
 // to one buffer of gzipSize(src) bytes.

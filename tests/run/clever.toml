@@ -2,7 +2,7 @@
 name = "gztest"
 
 [deps]
-gzip = { path = "../../src" }
+gzip = { path = "../.." }
 [[bin]]
 name = "gzt"
 entry = "main.clvr"

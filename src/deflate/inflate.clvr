@@ -1,5 +1,8 @@
 package gzip
 
+import self.errors.*
+import self.checksum.*
+
 // DEFLATE (RFC 1951) and zlib (RFC 1950) decompression, one shot: the whole stream in, the
 // whole output to one buffer, which is also the window (a distance may reach back to the
 // first byte written). Verdicts are zlib 1.2.12's `uncompress`, plus the strict rules of

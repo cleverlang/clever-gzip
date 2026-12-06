@@ -1,5 +1,7 @@
 package gzip
 
+import self.errors.*
+
 // Huffman decoding tables for DEFLATE (RFC 1951 §3.2.2), built from code lengths the way
 // libdeflate builds them, with zlib's verdicts on which codes are valid (inftrees.c):
 //
